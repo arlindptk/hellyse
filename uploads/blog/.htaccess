@@ -1,0 +1,4 @@
+# Pas d'exécution PHP dans les uploads
+<FilesMatch "\.(php|phtml|php5|cgi)$">
+  Require all denied
+</FilesMatch>
